@@ -5,7 +5,7 @@ feminino = 0
 soma_masculino = 0
 media_masculino = 0
 
-for i in range(3):
+for i in range(15):
     altura = float(input("Digite altura: "))
     genero = input("Digite gênero (F ou M):")
 
